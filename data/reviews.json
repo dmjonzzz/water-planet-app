@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Kudzai Moyo",
+    "location": "Borrowdale, Harare",
+    "rating": 5,
+    "date": "August 2026",
+    "service": "5.2 - 6.3kVA Solar System",
+    "comment": "Water Planet installed our 5.2 - 6.3kVA solar system with the Phocos inverter flawlessly! We have zero power outages now. Fix and supply price was great."
+  },
+  {
+    "id": 2,
+    "name": "Farai Chitate",
+    "location": "Mount Pleasant, Harare",
+    "rating": 5,
+    "date": "July 2026",
+    "service": "Borehole & Tank Stand",
+    "comment": "Loved the brick tank stand and pressure pump installation! Solid workmanship and friendly engineers."
+  },
+  {
+    "id": 3,
+    "name": "Tendai Gumbo",
+    "location": "Avondale, Harare",
+    "rating": 5,
+    "date": "June 2026",
+    "service": "3.2 - 4kVA Solar System",
+    "comment": "Installed the 3.2 - 4kVA system at $1.4k fix and supply. Honest pricing, excellent customer service, and reliable solar energy."
+  },
+  {
+    "id": 4,
+    "name": "Sarah van Zyl",
+    "location": "Highlands, Harare",
+    "rating": 5,
+    "date": "May 2026",
+    "service": "Geophysical Water Siting",
+    "comment": "Their geophysical survey map was spot on! Found water exactly where they mapped it."
+  }
+]

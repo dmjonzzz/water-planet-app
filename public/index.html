@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Water Planet Boreholes (Pvt) Ltd - Est. 2016 (10 Years of Excellence). Borehole drilling, solar power systems, pumps, plumbing and water solutions in Harare, Zimbabwe.">
+  <title>Water Planet Boreholes | Solar & Water Solutions Harare Zimbabwe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Background Water Physics Motion Graphic Canvas -->
+  <canvas id="water-canvas"></canvas>
+
+  <!-- Top Announcement Bar with Social & Phone Links -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span class="badge-announcement">🏆 ESTABLISHED IN 2016 · 10 YEARS OF EXCELLENCE</span>
+        <span class="hide-mobile">📍 62 Livingston Cnr Livingston 6th Ave, Harare</span>
+      </div>
+      <div class="top-bar-right">
+        <a href="tel:+263772534508" class="top-link">📞 0772 534 508</a>
+        <a href="https://wa.me/263772534508" target="_blank" class="top-link wa-top">💬 WhatsApp Direct</a>
+        <a href="https://facebook.com/waterplanetboreholes" target="_blank" class="social-icon-btn" title="Facebook Page">
+          <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+        <a href="https://instagram.com/waterplanetboreholes" target="_blank" class="social-icon-btn" title="Instagram Page">
+          <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header id="main-header">
+    <div class="container">
+      <nav>
+        <a class="brand" href="#home">
+          <div class="brand-mark">≈</div>
+          <div>
+            <span>WATER PLANET</span>
+            <small>Boreholes (Pvt) Ltd</small>
+          </div>
+        </a>
+        <div class="links">
+          <a href="#services">Services</a>
+          <a href="#packages">Solar Packages</a>
+          <a href="#proof-of-work">Evidence of Work</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#faq">FAQ</a>
+          <a href="gallery.html" class="highlight-link">📷 Client Gallery</a>
+          <a href="#about">About (10 Yrs)</a>
+          <a href="#contact">Contact</a>
+          <button class="btn nav-btn open-modal-btn" data-service="General Reservation">
+            💬 Get a Quote
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section with Motion Graphics & Solar Canvas -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div>
+          <div class="eyebrow">
+            <span class="pulse-dot"></span>
+            ESTABLISHED 2016 · 10 YEARS OF TRUSTED SERVICE IN ZIMBABWE
+          </div>
+          <h1>Reliable <span>power & water</span> solutions.</h1>
+          <p>Professional borehole drilling, hybrid solar power systems, pumps, plumbing and complete water infrastructure for homes and businesses across Zimbabwe.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary open-modal-btn" data-service="Solar System Reservation">
+              ⚡ Instant WhatsApp Reservation
+            </button>
+            <a class="btn btn-secondary" href="#calculator">
+              🧮 Solar & Battery Calculator
+            </a>
+            <a href="gallery.html" class="btn btn-outline-hero">
+              🖼 View Client Photo Gallery
+            </a>
+          </div>
+          <div class="hero-ratings-teaser">
+            <div class="stars-inline">★★★★★</div>
+            <span><strong>4.9 / 5.0 Rating</strong> based on 128+ verified client installations</span>
+          </div>
+        </div>
+
+        <!-- Hero Card with Interactive 3D Solar Model Simulation -->
+        <div class="hero-card tilt-card" id="hero-tilt">
+          <div class="hero-card-header">
+            <h3>Power your home with solar</h3>
+            <span class="badge-solar-live">LIVE SYSTEM SIMULATOR</span>
+          </div>
+          <div class="sub">Fix & Supply packages from Water Planet</div>
+          
+          <!-- Interactive Solar Canvas Graphic -->
+          <div class="solar-model-box">
+            <canvas id="solar-canvas" width="360" height="140"></canvas>
+            <div class="solar-stats-bar">
+              <div><span>Sunlight Generation</span><strong id="live-sun-val">4.8 kW</strong></div>
+              <div><span>Battery Reserve</span><strong id="live-bat-val">98% Full</strong></div>
+              <div><span>Pumping Pressure</span><strong id="live-press-val">4.2 Bar</strong></div>
+            </div>
+          </div>
+
+          <div class="hero-grid">
+            <div class="mini open-modal-btn" data-service="Solar Package" data-package="1kVA Solar System ($1,300)">
+              <b>1kVA</b>
+              <span>Solar System</span>
+              <small class="mini-price">$1,300 Fix & Supply</small>
+            </div>
+            <div class="mini open-modal-btn" data-service="Solar Package" data-package="3.2 - 4kVA Solar System ($1,400)">
+              <b>3.2-4kVA</b>
+              <span>Solar System</span>
+              <small class="mini-price">$1,400 Fix & Supply</small>
+            </div>
+            <div class="mini open-modal-btn" data-service="Solar Package" data-package="5.2 - 6.3kVA Solar System ($2,400)">
+              <b>5.2-6.3kVA</b>
+              <span>High Power System</span>
+              <small class="mini-price">$2,400 Fix & Supply</small>
+            </div>
+            <div class="mini open-modal-btn" data-service="Borehole Drilling">
+              <b>24/7</b>
+              <span>Water Solutions</span>
+              <small class="mini-price">Borehole & Tanks</small>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="wave"></div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow-section">OUR CORE CAPABILITIES</span>
+            <h2>What we do</h2>
+          </div>
+          <p>One trusted team for water infrastructure, backup power, solar installations, and emergency repairs since 2016.</p>
+        </div>
+        <div class="services">
+          <div class="service">
+            <div class="service-img-wrapper">
+              <img src="/images/work_client_tank_tap.jpg" alt="Borehole & Tank Stand Installation" class="service-img">
+              <div class="icon">◉</div>
+            </div>
+            <h3>Borehole Drilling & Towers</h3>
+            <p>Borehole drilling, steel & brick water tank towers, pressure tanks, casing, capacity testing, and flush-outs across Zimbabwe.</p>
+            <button class="service-link open-modal-btn" data-service="Borehole Drilling">Request Drilling Quote →</button>
+          </div>
+          <div class="service">
+            <div class="service-img-wrapper">
+              <img src="/images/work_phocos_inverter.jpg" alt="Phocos Hybrid Inverter Installation" class="service-img">
+              <div class="icon">☀</div>
+            </div>
+            <h3>Hybrid Inverters & Solar</h3>
+            <p>Phocos & MUST hybrid solar inverters, lithium energy storage, and solar panel arrays engineered for continuous household and commercial power.</p>
+            <button class="service-link open-modal-btn" data-service="Solar Power System">View Solar Options →</button>
+          </div>
+          <div class="service">
+            <div class="service-img-wrapper">
+              <img src="/images/work_water_tank_pressure.jpg" alt="Submersible Pumps & Pressure Tanks" class="service-img">
+              <div class="icon">⌁</div>
+            </div>
+            <h3>Pumps & Pressure Vessels</h3>
+            <p>High-efficiency submersible pumps, blue pressure tanks, automated control boxes, and geyser integrations.</p>
+            <button class="service-link open-modal-btn" data-service="Water Pumps">Inquire Pump Systems →</button>
+          </div>
+          <div class="service">
+            <div class="service-img-wrapper">
+              <img src="/images/work_geophysical_survey.jpg" alt="Geophysical Water Siting" class="service-img">
+              <div class="icon">✦</div>
+            </div>
+            <h3>Geophysical Water Siting</h3>
+            <p>Scientific 2D hydrogeological resistivity mapping to pinpoint high-yield underground water aquifers prior to drilling.</p>
+            <button class="service-link open-modal-btn" data-service="Geophysical Water Siting">Book Water Siting →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solar Packages Section with Updated Pricing -->
+    <section id="packages">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow-section">TRANSPARENT FIX & SUPPLY PRICING</span>
+            <h2>Solar & Backup Packages</h2>
+          </div>
+          <p>Package prices and specifications from Water Planet. All packages include full equipment, accessories, fix and supply installation.</p>
+        </div>
+        
+        <div class="packages" id="packages-container">
+          <!-- Populated via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Solar Payback & Sizing Calculator -->
+    <section id="calculator" class="calculator-section">
+      <div class="container">
+        <div class="calculator-card">
+          <div class="calculator-header">
+            <span class="eyebrow">INTERACTIVE POWER ESTIMATOR</span>
+            <h2>Calculate Your Solar System Requirements</h2>
+            <p>Adjust your estimated daily energy use to discover the recommended inverter capacity, solar panels, and battery configuration.</p>
+          </div>
+
+          <div class="calculator-grid">
+            <div class="calc-inputs">
+              <div class="form-group">
+                <label>Estimated Daily Appliances / Load</label>
+                <select id="calc-appliances-select">
+                  <option value="1">Basic (Lights, TV, Wi-Fi, Laptop, Phone Chargers)</option>
+                  <option value="2" selected>Standard (Lights, TV, Wi-Fi, Fridge, Deep Freezer, Fans)</option>
+                  <option value="3">Advanced (Standard + Borehole Pump + Washing Machine)</option>
+                  <option value="4">Heavy / Commercial (All Appliances + Multiple Pumps + AC)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label>Sunlight Hours per Day in Zimbabwe: <strong id="sunlight-hours-val">5.5 Hours</strong></label>
+                <input type="range" id="sunlight-range" min="4" max="8" step="0.5" value="5.5">
+              </div>
+
+              <div class="form-group">
+                <label>Borehole Water Pump Required?</label>
+                <div class="toggle-group">
+                  <button class="toggle-btn active" id="pump-yes">Yes (0.75HP - 2HP)</button>
+                  <button class="toggle-btn" id="pump-no">No Pump Required</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="calc-results">
+              <h3>Recommended Setup</h3>
+              <div class="calc-res-item">
+                <span>Suggested Inverter Capacity</span>
+                <strong id="res-inverter">3.2 - 4kVA Pure Sine Hybrid Inverter</strong>
+              </div>
+              <div class="calc-res-item">
+                <span>Recommended Solar Panels</span>
+                <strong id="res-panels">4 × 400W Monocrystalline Panels</strong>
+              </div>
+              <div class="calc-res-item">
+                <span>Battery Storage Capacity</span>
+                <strong id="res-battery">High-Capacity Battery Storage</strong>
+              </div>
+              <div class="calc-res-item price-item">
+                <span>Fixed & Supplied Package Price</span>
+                <strong id="res-price">$1,400 USD (Fix & Supply)</strong>
+              </div>
+              <button class="btn btn-primary width-100 open-modal-btn" id="calc-book-btn" data-service="Solar System Calculator Recommendation">
+                💬 Reserve This Recommended System via WhatsApp
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Evidence of Works Done Section (Substituted with Real User Photos) -->
+    <section id="proof-of-work" class="proof-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow-section">REAL PROJECT EVIDENCE</span>
+            <h2>Evidence of Works Done</h2>
+          </div>
+          <div class="section-actions">
+            <a href="gallery.html" class="btn btn-primary">View Full Client Gallery →</a>
+          </div>
+        </div>
+        <p class="section-sub-text">Real installation projects completed across Harare, Borrowdale, Mount Pleasant, Avondale, and surrounding regions in Zimbabwe.</p>
+
+        <div class="proof-grid" id="proof-grid-container">
+          <!-- Dynamically populated via JS using real user photos -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Client Photo Gallery Teaser Section -->
+    <section class="gallery-teaser-section">
+      <div class="container">
+        <div class="gallery-teaser-box">
+          <div class="gallery-teaser-info">
+            <span class="eyebrow">SERVED CLIENTS PHOTO GALLERY</span>
+            <h2>Explore Photos of Our Served Clients</h2>
+            <p>We take pride in our 10-year track record. Visit our dedicated client gallery page to see satisfied homeowners, farms, and corporate clients using Water Planet installations.</p>
+            <a href="gallery.html" class="btn btn-primary">
+              📷 Open Full Client Photo Gallery (Separate Page)
+            </a>
+          </div>
+          <div class="gallery-teaser-grid">
+            <img src="/images/work_phocos_inverter.jpg" alt="Phocos Inverter Installation">
+            <img src="/images/work_water_tank_pressure.jpg" alt="Water Tank Stand & Pressure Pump">
+            <img src="/images/work_client_tank_tap.jpg" alt="Satisfied Client at Fresh Water Tap">
+            <img src="/images/work_solar_panel_installation.jpg" alt="Engineers Installing Solar Array">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews & Rating Section -->
+    <section id="reviews" class="reviews-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow-section">CUSTOMER TESTIMONIALS</span>
+            <h2>Ratings & Reviews</h2>
+          </div>
+          <button class="btn btn-primary" id="open-review-modal-btn">⭐ Write a Review</button>
+        </div>
+
+        <div class="reviews-summary-card">
+          <div class="rating-big-box">
+            <span class="rating-number" id="avg-rating-val">4.9</span>
+            <div class="rating-stars">★★★★★</div>
+            <span class="rating-count" id="total-reviews-count">Based on 128 Verified Reviews</span>
+          </div>
+
+          <div class="rating-bars">
+            <div class="bar-row"><span>5 Stars</span><div class="bar-bg"><div class="bar-fill" style="width: 95%"></div></div><span>95%</span></div>
+            <div class="bar-row"><span>4 Stars</span><div class="bar-bg"><div class="bar-fill" style="width: 5%"></div></div><span>5%</span></div>
+            <div class="bar-row"><span>3 Stars</span><div class="bar-bg"><div class="bar-fill" style="width: 0%"></div></div><span>0%</span></div>
+            <div class="bar-row"><span>2 Stars</span><div class="bar-bg"><div class="bar-fill" style="width: 0%"></div></div><span>0%</span></div>
+            <div class="bar-row"><span>1 Star</span><div class="bar-bg"><div class="bar-fill" style="width: 0%"></div></div><span>0%</span></div>
+          </div>
+        </div>
+
+        <div class="reviews-grid" id="reviews-grid-container">
+          <!-- Dynamically populated via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Frequently Asked Questions (FAQ) Accordion -->
+    <section id="faq" class="faq-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow-section">GOT QUESTIONS?</span>
+            <h2>Frequently Asked Questions</h2>
+          </div>
+          <p>Everything you need to know about borehole drilling, solar systems, warranties, and pricing in Zimbabwe.</p>
+        </div>
+
+        <div class="faq-search-box">
+          <input type="text" id="faq-search-input" placeholder="🔍 Search questions (e.g. 3.2-4kva price, 5.2-6.3kva fix and supply, borehole depth...)" />
+        </div>
+
+        <div class="faq-accordion" id="faq-accordion-container">
+          <div class="faq-item" data-category="solar">
+            <button class="faq-question">
+              <span>What are the fix and supply prices for 3.2-4kVA and 5.2-6.3kVA solar systems?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Our standard fix and supply prices are: <strong>3.2 - 4kVA Solar System is $1,400 ($1.4k) fix and supply</strong>, and the <strong>5.2 - 6.3kVA Solar System is $2,400 ($2.4k) fix and supply</strong>. Both include full inverter equipment, batteries, solar panel array, mounting accessories, and complete installation.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="borehole">
+            <button class="faq-question">
+              <span>How deep do you drill boreholes, and what is included in the service?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>We conduct professional borehole drilling up to required water table depths (typically 40m - 120m in Harare and surrounding areas). Our turnkey borehole package includes 2D geophysical water siting, drilling, PVC casing, gravel pack, flush-out, capacity yield test, and submersible pump installation.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="warranty">
+            <button class="faq-question">
+              <span>What warranties do Phocos and MUST solar inverters come with?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>All Phocos and MUST hybrid inverters come with standard manufacturer warranties, solar panels feature 10-25 year performance guarantees, and lithium battery banks carry long-term degradation warranties. We also provide complete technical support.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="company">
+            <button class="faq-question">
+              <span>How long has Water Planet Boreholes been operating?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Water Planet Boreholes (Pvt) Ltd was <strong>established in 2016</strong>. We are celebrating <strong>10 years of service (2016 - 2026)</strong> in Zimbabwe with over hundreds of successfully completed water and power projects.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Business & 10 Year Experience Section -->
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div>
+          <span class="eyebrow">ESTABLISHED 2016 · 10 YEARS OF EXCELLENCE</span>
+          <h2>Specialists in water and energy.</h2>
+          <p>Water Planet Boreholes (Pvt) Ltd has spent 10 years building a reputation for engineering excellence across Zimbabwe. Founded in 2016, we provide end-to-end solutions for reliable water supply, submersible pumps, plumbing, and hybrid solar energy systems.</p>
+          
+          <div class="about-highlights">
+            <h3>Why Customers Choose Water Planet:</h3>
+            <div class="checks">
+              <div><span>✓</span> <strong>10+ Years Industry Experience</strong> (Est. 2016) in Zimbabwean hydrogeology and solar energy.</div>
+              <div><span>✓</span> <strong>Turnkey End-to-End Solutions</strong>: Siting, drilling, pumps, tank stands, and solar inverters under one roof.</div>
+              <div><span>✓</span> <strong>Genuine Components Only</strong>: Official Phocos and MUST inverters, high-capacity batteries, and high-yield panels.</div>
+              <div><span>✓</span> <strong>24/7 Rapid Technical Support</strong>: Dedicated emergency maintenance team based in Harare.</div>
+              <div><span>✓</span> <strong>Fix & Supply Guaranteed Pricing</strong>: Transparent $1.4k (3.2-4kVA) and $2.4k (5.2-6.3kVA) fix and supply packages.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-right-column">
+          <div class="about-image-card">
+            <img src="/images/work_phocos_inverter.jpg" alt="Water Planet Solar & Inverter Engineering" class="about-img">
+            <div class="experience-badge-floating">
+              <strong>10 YEARS</strong>
+              <span>2016 — 2026</span>
+            </div>
+          </div>
+
+          <div class="stats">
+            <div class="stat"><strong>2016</strong><span>Year Established</span></div>
+            <div class="stat"><strong>10 Yrs</strong><span>Field Experience</span></div>
+            <div class="stat"><strong>500+</strong><span>Boreholes & Solar Sites</span></div>
+            <div class="stat"><strong>24/7</strong><span>Rapid Support</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Direct Reservation Section -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow-section">GET IN TOUCH DIRECTLY</span>
+            <h2>Let's Talk</h2>
+          </div>
+          <p>Tell us what you need and Water Planet will help you choose a suitable water or solar solution.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Water Planet Boreholes (Pvt) Ltd</h3>
+            <p class="company-badge">Established 2016 · 10 Years Experience</p>
+
+            <div class="contact-item">
+              <div class="c-icon">📍</div>
+              <div>
+                <b>Physical Address</b>
+                <span>62 Livingston Cnr Livingston 6th Avenue, Harare, Zimbabwe</span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="c-icon">📞</div>
+              <div>
+                <b>Direct Phone Lines</b>
+                <span>
+                  <a href="tel:+263772534508">0772 534 508</a> · <a href="tel:+263719534509">0719 534 509</a><br>
+                  <a href="tel:+263777959044">0777 959 044</a> · <a href="tel:+263776816830">0776 816 830</a>
+                </span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="c-icon">💬</div>
+              <div>
+                <b>WhatsApp Direct</b>
+                <span><a href="https://wa.me/263772534508" target="_blank" class="wa-contact-link">Chat on WhatsApp (0772 534 508) →</a></span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="c-icon">✉</div>
+              <div>
+                <b>Official Email</b>
+                <span><a href="mailto:waterplanet06@gmail.com">waterplanet06@gmail.com</a></span>
+              </div>
+            </div>
+
+            <div class="contact-socials-box">
+              <b>Connect on Social Media:</b>
+              <div class="social-buttons">
+                <a href="https://facebook.com/waterplanetboreholes" target="_blank" class="btn btn-social fb-btn">
+                  Facebook Page
+                </a>
+                <a href="https://instagram.com/waterplanetboreholes" target="_blank" class="btn btn-social ig-btn">
+                  Instagram Direct
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Direct Client Contact Form -->
+          <form id="contact-form" class="main-contact-form">
+            <h3>Send Reservation / Message</h3>
+            <p>Form automatically pre-fills a formatted WhatsApp template or sends directly via email.</p>
+            
+            <div class="row">
+              <input required id="c-name" type="text" placeholder="Your Full Name">
+              <input required id="c-phone" type="tel" placeholder="Phone Number (e.g. 0771234567)">
+            </div>
+            <div class="row">
+              <input id="c-email" type="email" placeholder="Email Address (Optional)">
+              <select id="c-service">
+                <option value="Borehole Drilling & Tank Stand">Borehole Drilling & Tank Stand</option>
+                <option value="1kVA Solar / Backup System ($1,300)">1kVA Solar / Backup System ($1,300)</option>
+                <option value="3.2 - 4kVA Solar System ($1,400 Fix & Supply)">3.2 - 4kVA Solar System ($1,400 Fix & Supply)</option>
+                <option value="5.2 - 6.3kVA Solar System ($2,400 Fix & Supply)">5.2 - 6.3kVA Solar System ($2,400 Fix & Supply)</option>
+                <option value="Submersible Pump Installation">Submersible Pump Installation</option>
+                <option value="Geophysical Water Siting">Geophysical Water Siting</option>
+              </select>
+            </div>
+            <input id="c-location" type="text" placeholder="Installation Location in Zimbabwe (e.g. Borrowdale, Harare)">
+            <textarea required id="c-notes" placeholder="Describe your requirement... (e.g. Need 3.2-4kVA solar system setup for home + borehole pump)"></textarea>
+            
+            <div class="form-submit-actions">
+              <button class="form-btn wa-submit-btn" type="button" id="send-wa-contact-btn">
+                💬 Submit via WhatsApp Direct
+              </button>
+              <button class="form-btn email-submit-btn" type="submit" id="send-email-contact-btn">
+                ✉ Submit via Email
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- WhatsApp Quick Booking & Reservation Modal -->
+  <div class="modal-backdrop" id="reservation-modal">
+    <div class="modal-card">
+      <button class="modal-close" id="close-modal-btn">&times;</button>
+      <div class="modal-head">
+        <h2>🌊 Instant Reservation & Quote Template</h2>
+        <p>Fill out this quick form to generate a structured WhatsApp booking message or send an email reservation.</p>
+      </div>
+
+      <form id="modal-reservation-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name *</label>
+            <input type="text" id="m-name" required placeholder="e.g. John Doe">
+          </div>
+          <div class="form-group">
+            <label>Phone Number *</label>
+            <input type="tel" id="m-phone" required placeholder="e.g. 0772 534 508">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Requested Service *</label>
+            <select id="m-service">
+              <option value="Borehole Drilling & Tank Stand">Borehole Drilling & Tank Stand</option>
+              <option value="1kVA Backup System ($650)">1kVA Backup System ($650)</option>
+              <option value="1kVA Solar System ($1,300)">1kVA Solar System ($1,300)</option>
+              <option value="3.2 - 4kVA Solar System ($1,400 Fix & Supply)">3.2 - 4kVA Solar System ($1,400 Fix & Supply)</option>
+              <option value="5.2 - 6.3kVA Solar System ($2,400 Fix & Supply)">5.2 - 6.3kVA Solar System ($2,400 Fix & Supply)</option>
+              <option value="Submersible Pump & Pressure Vessel">Submersible Pump & Pressure Vessel</option>
+              <option value="Geophysical Water Siting">Geophysical Water Siting</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Location in Zimbabwe *</label>
+            <input type="text" id="m-location" required placeholder="e.g. Borrowdale, Harare">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Preferred Date</label>
+            <input type="date" id="m-date">
+          </div>
+          <div class="form-group">
+            <label>Email Address (Optional)</label>
+            <input type="email" id="m-email" placeholder="client@example.com">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Additional Notes / Special Instructions</label>
+          <textarea id="m-notes" placeholder="Specify any details, e.g., depth requirement, panel mounting preference..."></textarea>
+        </div>
+
+        <div class="modal-actions-dual">
+          <button type="button" class="btn btn-wa-large" id="modal-wa-btn">
+            💬 Launch WhatsApp Direct Booking
+          </button>
+          <button type="submit" class="btn btn-email-large" id="modal-email-btn">
+            ✉ Send Reservation via Email
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Write Customer Review Modal -->
+  <div class="modal-backdrop" id="review-modal">
+    <div class="modal-card">
+      <button class="modal-close" id="close-review-modal-btn">&times;</button>
+      <div class="modal-head">
+        <h2>⭐ Write a Customer Review</h2>
+        <p>Share your experience working with Water Planet Boreholes.</p>
+      </div>
+
+      <form id="customer-review-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name *</label>
+            <input type="text" id="rev-name" required placeholder="e.g. Kudzai Moyo">
+          </div>
+          <div class="form-group">
+            <label>Location *</label>
+            <input type="text" id="rev-location" required placeholder="e.g. Mount Pleasant, Harare">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Service Provided *</label>
+            <input type="text" id="rev-service" required placeholder="e.g. 3.2 - 4kVA Solar System ($1,400)">
+          </div>
+          <div class="form-group">
+            <label>Star Rating *</label>
+            <select id="rev-rating" required>
+              <option value="5">★★★★★ (5 Stars - Outstanding)</option>
+              <option value="4">★★★★☆ (4 Stars - Very Good)</option>
+              <option value="3">★★★☆☆ (3 Stars - Satisfactory)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Your Review / Feedback *</label>
+          <textarea id="rev-comment" required placeholder="Write about the installation, water yield, solar performance, and team service..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary width-100">Publish Customer Review</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Floating Widget -->
+  <a href="https://wa.me/263772534508?text=Hi%20Water%20Planet!%20I%20would%20like%20to%20inquire%20about%20your%20borehole%20and%20solar%20services." target="_blank" class="floating-wa-btn" title="Chat with Water Planet on WhatsApp">
+    <div class="wa-pulse"></div>
+    <svg width="28" height="28" fill="white" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+    <span>Chat WhatsApp</span>
+  </a>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <div class="brand footer-brand">
+          <div class="brand-mark">≈</div>
+          <div>
+            <span>WATER PLANET</span>
+            <small>Boreholes (Pvt) Ltd · Est. 2016</small>
+          </div>
+        </div>
+        <p>Celebrating 10 years of providing clean water access, solar power backup, and professional plumbing engineering across Harare and Zimbabwe.</p>
+        <div class="footer-socials">
+          <a href="https://facebook.com/waterplanetboreholes" target="_blank">Facebook Page</a> · 
+          <a href="https://instagram.com/waterplanetboreholes" target="_blank">Instagram Direct</a> · 
+          <a href="https://wa.me/263772534508" target="_blank">WhatsApp Direct</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Navigation</h4>
+        <ul>
+          <li><a href="#services">Our Services</a></li>
+          <li><a href="#packages">Solar Packages</a></li>
+          <li><a href="#proof-of-work">Evidence of Work</a></li>
+          <li><a href="#reviews">Customer Reviews</a></li>
+          <li><a href="gallery.html">Client Photo Gallery</a></li>
+          <li><a href="#about">About Water Planet (10 Yrs)</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Direct Contact</h4>
+        <p>📍 62 Livingston Cnr Livingston 6th Ave, Harare</p>
+        <p>📞 0772 534 508 · 0719 534 509</p>
+        <p>📞 0777 959 044 · 0776 816 830</p>
+        <p>✉ waterplanet06@gmail.com</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Water Planet Boreholes (Pvt) Ltd. All Rights Reserved.</span>
+      <span>10 Years of Reliable Water & Power Solutions</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

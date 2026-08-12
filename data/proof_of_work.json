@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Phocos PSW-H Hybrid Inverter Installation",
+    "location": "Borrowdale, Harare",
+    "date": "Completed Installation",
+    "image": "/images/work_phocos_inverter.jpg",
+    "description": "Neat indoor installation of Phocos PSW-H Pure Sine Wave Hybrid Inverter system with digital LCD power telemetry and distribution panel.",
+    "specs": "Phocos PSW-H Hybrid Inverter, Smart Solar Charge Controller"
+  },
+  {
+    "id": 2,
+    "title": "Water Storage Tank Tower & Pressure System",
+    "location": "Mount Pleasant, Harare",
+    "date": "Completed Installation",
+    "image": "/images/work_water_tank_pressure.jpg",
+    "description": "Heavy-duty brick water tank stand with blue pressure vessel, automated pressure switch, and professional piping for consistent water flow.",
+    "specs": "High-Capacity Tank Stand, Automated Pressure Tank & Valves"
+  },
+  {
+    "id": 3,
+    "title": "Borehole Water Tower & Community Tap System",
+    "location": "Glen Lorne, Harare",
+    "date": "Completed Installation",
+    "image": "/images/work_client_tank_tap.jpg",
+    "description": "Complete water access project featuring high elevated steel water tank stand, submersible pump, and direct fresh water tap.",
+    "specs": "Elevated Tank Stand, Submersible Borehole Pump, Direct Tap"
+  },
+  {
+    "id": 4,
+    "title": "Geophysical Borehole Siting & Aquifer Mapping",
+    "location": "Avondale, Harare",
+    "date": "Completed Survey",
+    "image": "/images/work_geophysical_survey.jpg",
+    "description": "High-precision 2D resistivity geophysical water survey chart used to pinpoint subterranean water aquifers before drilling.",
+    "specs": "Scientific Hydrogeological Survey & Underground Mapping"
+  },
+  {
+    "id": 5,
+    "title": "Large-Scale Ground Mounted Solar Array",
+    "location": "Harare Rural Farm",
+    "date": "Completed Installation",
+    "image": "/images/work_solar_panels_ground.jpg",
+    "description": "Commercial ground-mounted high-efficiency solar panel matrix engineered for optimal sun tracking and maximum daily kWh output.",
+    "specs": "High-Efficiency Solar Array, Galvanized Steel Racking"
+  },
+  {
+    "id": 6,
+    "title": "Certified On-Roof Solar Panel Installation",
+    "location": "Highlands, Harare",
+    "date": "Completed Installation",
+    "image": "/images/work_solar_panel_installation.jpg",
+    "description": "Professional Water Planet engineering crew conducting roof mounting, alignment, and weather-proof wiring of solar panels.",
+    "specs": "Roof Mount System, Certified Safety & Weatherproof Wiring"
+  }
+]

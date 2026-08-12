@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Satisfied Clients Receiving Fresh Water",
+    "client": "Mr. & Mrs. Chiweshe",
+    "location": "Harare, Zimbabwe",
+    "image": "/images/work_client_tank_tap.jpg",
+    "service": "Borehole & Tank Stand"
+  },
+  {
+    "id": 2,
+    "title": "Phocos Hybrid Inverter Setup",
+    "client": "Borrowdale Residency",
+    "location": "Borrowdale, Harare",
+    "image": "/images/work_phocos_inverter.jpg",
+    "service": "Inverter & Battery"
+  },
+  {
+    "id": 3,
+    "title": "Tank Stand & Pressure Pump Unit",
+    "client": "Mount Pleasant Site",
+    "location": "Mount Pleasant, Harare",
+    "image": "/images/work_water_tank_pressure.jpg",
+    "service": "Plumbing & Tank"
+  },
+  {
+    "id": 4,
+    "title": "Geophysical Hydrogeological Survey",
+    "client": "Avondale Estate",
+    "location": "Avondale, Harare",
+    "image": "/images/work_geophysical_survey.jpg",
+    "service": "Borehole Siting"
+  },
+  {
+    "id": 5,
+    "title": "Ground Solar Panel Array",
+    "client": "Farm Commercial Site",
+    "location": "Harare South",
+    "image": "/images/work_solar_panels_ground.jpg",
+    "service": "Solar System"
+  },
+  {
+    "id": 6,
+    "title": "Roof Installation by Water Planet Engineers",
+    "client": "Highlands Home",
+    "location": "Highlands, Harare",
+    "image": "/images/work_solar_panel_installation.jpg",
+    "service": "Solar Panel Array"
+  }
+]

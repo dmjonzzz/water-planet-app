@@ -1,0 +1,27 @@
+{
+  "name": "water-planet-boreholes-app",
+  "version": "2.0.0",
+  "description": "Interactive Web Application for Water Planet Boreholes with Database Storage & Owner Email Notifications",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "nodemailer": "^6.9.13",
+    "sqlite3": "^5.1.7",
+    "dotenv": "^16.4.5"
+  },
+  "keywords": [
+    "water",
+    "boreholes",
+    "solar",
+    "zimbabwe",
+    "express",
+    "sqlite"
+  ],
+  "author": "Water Planet Boreholes (Pvt) Ltd",
+  "license": "ISC"
+}

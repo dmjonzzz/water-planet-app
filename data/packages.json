@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1kva-backup",
+    "category": "backup",
+    "name": "1kVA Backup System",
+    "subtitle": "BACKUP SYSTEM",
+    "price": 650,
+    "badge": "Fix & Supply",
+    "features": [
+      "1000W UPS inverter",
+      "100Ah battery",
+      "Complete wiring & installation",
+      "Lights, TV, WiFi & laptops",
+      "Fan & chargers"
+    ]
+  },
+  {
+    "id": "1kva-solar",
+    "category": "solar",
+    "name": "1kVA Solar System",
+    "subtitle": "SOLAR SYSTEM",
+    "price": 1300,
+    "badge": "Fix & Supply",
+    "features": [
+      "1000W MUST hybrid inverter",
+      "100Ah gel battery",
+      "2 × 230W solar panels",
+      "Full accessories & mounting",
+      "Lights, TV, WiFi & laptops"
+    ]
+  },
+  {
+    "id": "3kva-solar",
+    "category": "solar",
+    "name": "3.2 - 4kVA Solar System",
+    "subtitle": "SOLAR SYSTEM",
+    "price": 1400,
+    "badge": "Fix & Supply",
+    "features": [
+      "3.2 - 4kVA Pure Sine Inverter",
+      "High-capacity battery storage",
+      "High-wattage solar panel array",
+      "Borehole pump compatible",
+      "Fix and supply included"
+    ]
+  },
+  {
+    "id": "5kva-solar",
+    "category": "highpower",
+    "name": "5.2 - 6.3kVA Solar System",
+    "subtitle": "HIGH POWER SOLAR",
+    "price": 2400,
+    "badge": "Fix & Supply",
+    "features": [
+      "5.2 - 6.3kVA Smart Hybrid Inverter",
+      "Lithium energy storage bank",
+      "Heavy-duty solar panel array",
+      "Runs entire home & borehole pumps",
+      "Fix and supply included"
+    ]
+  }
+]
